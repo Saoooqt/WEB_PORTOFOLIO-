@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akbar Adilah — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="logo" onclick="scrollTo('hero')">A<span>.</span>A<SPAN> DESIGN</a>
+    <ul class="nav-links">
+      <li><button onclick="scrollTo('hero')"      data-section="hero">Home</button></li>
+      <li><button onclick="scrollTo('about')"     data-section="about">About</button></li>
+      <li><button onclick="scrollTo('education')" data-section="education">Education</button></li>
+      <li><button onclick="scrollTo('interests')" data-section="interests">Interests</button></li>
+      <li><button onclick="scrollTo('portfolio')"  data-section="portfolio">Portfolio</button></li>
+      <li><button onclick="scrollTo('guestbook')" data-section="guestbook">Guestbook</button></li>
+      <li><button onclick="scrollTo('contact')"   data-section="contact">Contact</button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu" onclick="openMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ MOBILE MENU ══════════════════════════════ -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-btn" onclick="closeMenu()">&#215;</button>
+  <button onclick="scrollTo('hero');closeMenu()">Home</button>
+  <button onclick="scrollTo('about');closeMenu()">About</button>
+  <button onclick="scrollTo('education');closeMenu()">Education</button>
+  <button onclick="scrollTo('interests');closeMenu()">Interests</button>
+  <button onclick="scrollTo('portfolio');closeMenu()">Portfolio</button>
+  <button onclick="scrollTo('guestbook');closeMenu()">Guestbook</button>
+  <button onclick="scrollTo('contact');closeMenu()">Contact</button>
+</div>
+
+<!-- ═══ HERO ═════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-label">
+        <div class="hero-label-line"></div>
+        <span>Portfolio</span>
+      </div>
+      <h1 class="hero-title">
+        Akbar<br>
+        <span class="gradient">Adilah.</span>
+      </h1>
+      <p class="hero-tagline">Mahasiswa IT | Web Developer &amp; Desainer Grafis Kreatif</p>
+      <p class="hero-desc">
+        Saya adalah mahasiswa IT yang berfokus pada pengembangan website modern dan desain visual
+        yang menarik. Saya menggabungkan logika pemrograman dengan kreativitas desain untuk
+        menciptakan pengalaman digital yang fungsional, estetis, dan berorientasi pada pengguna.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="scrollTo('about')">
+          Mulai Eksplorasi
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+        <div class="hero-icons">
+          <span title="Code">&#60;/&#62;</span>
+          <span title="Design">&#9998;</span>
+          <span title="Layout">&#9707;</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Foto -->
+      <div class="reveal-left" style="position:relative;">
+        <div class="about-img-wrap">
+          <!--
+            Ganti src="avatar.png" dengan path foto Anda.
+            Jika file tidak ditemukan, placeholder gradien biru akan muncul otomatis.
+          -->
+          <img src="ChatGPT Image May 8, 2026, 01_55_05 AM.png" alt="Akbar Adilah"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="about-img-placeholder" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+            </svg>
+          </div>
+          <div class="about-img-overlay"></div>
+          <div class="available-badge">
+            <div class="dot-green"></div>
+            Available for work
+          </div>
+        </div>
+        <div class="about-deco-tr"></div>
+        <div class="about-deco-bl"></div>
+      </div>
+
+      <!-- Teks -->
+      <div class="reveal-right">
+        <h2 class="section-title">About Me.</h2>
+        <div class="about-text">
+          <p>
+            Saya adalah Akbar Adilah, seorang mahasiswa di bidang IT yang memiliki
+            ketertarikan besar pada pengembangan web dan desain grafis. Saya berfokus pada pembuatan
+            website modern yang responsif serta desain visual yang menarik dan komunikatif.
+          </p>
+          <p>
+            Dalam pengembangan web, saya memiliki kemampuan dalam menggunakan HTML, CSS, dan JavaScript
+            untuk membangun tampilan yang interaktif dan ramah pengguna. Selain itu, saya juga memiliki
+            keahlian dalam desain grafis dengan memanfaatkan berbagai tools seperti Canva, Figma, dan
+            Affinity untuk menciptakan visual yang estetis dan sesuai kebutuhan.
+          </p>
+         
+        </div>
+        <div class="skills-wrap">
+          <div class="skills-label">Skills &amp; Tools</div>
+          <div class="skills-list">
+
+            <div class="skill-badge reveal delay-1">
+              <img src="https://cdn.simpleicons.org/html5/E34F26" class="skill-icon" alt="HTML5" />
+              HTML5
+            </div>
+
+            <div class="skill-badge reveal delay-2">
+              <img src="https://cdn.simpleicons.org/css/1572B6" class="skill-icon" alt="CSS3" />
+              CSS3
+            </div>
+
+            <div class="skill-badge reveal delay-3">
+              <img src="https://cdn.simpleicons.org/javascript/F7DF1E" class="skill-icon" alt="JavaScript" />
+              JavaScript
+            </div>
+
+            <div class="skill-badge reveal delay-4">
+              <svg class="skill-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.327 8.27L3.7.545a.545.545 0 0 1 .61-.29l7.418 2.28a.545.545 0 0 1 .386.523v1.09L17.6.545a.545.545 0 0 1 .735.51v22.39a.545.545 0 0 1-.735.51l-5.486-2.603v1.09a.545.545 0 0 1-.386.524l-7.418 2.28a.545.545 0 0 1-.61-.29L0.327 15.73A.545.545 0 0 1 0 15.2v-6.4A.545.545 0 0 1 .327 8.27zm6.491 5.97L3.6 11.998l3.218-2.243 3.618 3.27-3.618 3.27-3.218-2.253zm0-4.483L9.6 12l-2.782 2.243V9.757zm-.545 8.48 2.2-.677v-1.52L6.273 20.8zm0-13.527L8.473 7.96l-2.2.677V6.2z" fill="#007ACC"/>
+              </svg>
+              VS Code
+            </div>
+
+            <div class="skill-badge reveal delay-5">
+              <img src="https://cdn.simpleicons.org/figma/F24E1E" class="skill-icon" alt="Figma" />
+              Figma
+            </div>
+
+            <div class="skill-badge reveal delay-6">
+              <img src="https://cdn.simpleicons.org/canva/00C4CC" class="skill-icon" alt="Canva" />
+              Canva
+            </div>
+
+            <div class="skill-badge reveal delay-1">
+              <img src="https://cdn.simpleicons.org/affinitydesigner/1B72BE" class="skill-icon" alt="Affinity" />
+              Affinity
+            </div>
+
+            <div class="skill-badge reveal delay-2">
+              <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+                <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+              </svg>
+              UI/UX Design
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EDUCATION ═════════════════════════════════ -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-title">Education.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <!-- SD -->
+      <div class="timeline-item reveal delay-1">
+        <div class="timeline-node">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="timeline-card">
+          <div class="edu-period normal">Sekolah Dasar</div>
+          <h3>SD 2 Kota Langsa</h3>
+          <p>Pendidikan dasar yang menjadi fondasi awal perkembangan akademis.</p>
+        </div>
+      </div>
+
+      <!-- SMP -->
+      <div class="timeline-item reveal delay-2">
+        <div class="timeline-node">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="timeline-card">
+          <div class="edu-period normal">Madrasah Tsanawiyah</div>
+          <h3>MTS Ulumul Quran Langsa</h3>
+          <p>Pendidikan menengah pertama dengan fokus agama dan pengembangan akademik.</p>
+        </div>
+      </div>
+
+      <!-- SMA -->
+      <div class="timeline-item reveal delay-3">
+        <div class="timeline-node">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="timeline-card">
+          <div class="edu-period normal">Madrasah Aliyah</div>
+          <h3>MAN 2 Langsa</h3>
+          <p>Pendidikan menengah atas yang mempersiapkan diri memasuki perguruan tinggi.</p>
+        </div>
+      </div>
+
+      <!-- Kuliah -->
+      <div class="timeline-item reveal delay-4">
+        <div class="timeline-node active">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="timeline-card active">
+          <div class="edu-period active">Saat ini</div>
+          <h3>Universitas Samudra</h3>
+          <p>Mahasiswa Program Studi Teknologi Informasi — fokus pada web development dan desain grafis.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INTERESTS ══════════════════════════════════ -->
+<section id="interests">
+  <div class="container">
+    <div class="interests-grid">
+
+      <div class="reveal-left">
+        <h2 class="section-title">
+          Interests &amp;<br>
+          <span style="background:linear-gradient(135deg,#0cd4f5,#a855f7);
+                       -webkit-background-clip:text;
+                       -webkit-text-fill-color:transparent;
+                       background-clip:text;">
+            Career Goals.
+          </span>
+        </h2>
+        <p class="interests-quote">
+          "Saya memiliki minat yang besar dalam bidang pengembangan web dan desain visual, khususnya
+          dalam menciptakan tampilan website yang modern, responsif, dan user-friendly. Tujuan karier
+          saya adalah menjadi seorang Web Developer profesional yang mampu membangun solusi digital
+          inovatif serta berkontribusi dalam pengembangan teknologi di masa depan."
+        </p>
+      </div>
+
+      <div class="interests-cards reveal-right">
+        <div class="interest-card reveal delay-2">
+          <div class="interest-icon" style="background:rgba(12,212,245,0.15);">&#127919;</div>
+          <h3>Modern Web</h3>
+          <p>Fokus pada pembuatan website modern, cepat, dan responsif untuk semua perangkat.</p>
+        </div>
+        <div class="interest-card reveal delay-3">
+          <div class="interest-icon" style="background:rgba(168,85,247,0.15);">&#9889;</div>
+          <h3>Visual Design</h3>
+          <p>Menciptakan antarmuka yang estetis dan berpusat pada pengalaman pengguna.</p>
+        </div>
+        <div class="interest-card reveal delay-4">
+          <div class="interest-icon" style="background:rgba(236,72,153,0.15);">&#129522;</div>
+          <h3>Future Tech</h3>
+          <p>Terus belajar dan berinovasi mengikuti perkembangan teknologi terkini.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PORTFOLIO ══════════════════════════════════ -->
+<section id="portfolio">
+  <div class="container">
+    <div class="portfolio-header reveal">
+      <h2 class="section-title">Portfolio</h2>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- Proyek 1 -->
+      <div class="portfolio-card reveal delay-1">
+        <div class="portfolio-img">
+          <!--
+            Ganti src="portfolio-web.png" dengan path gambar proyek Anda.
+            Jika tidak ada, placeholder warna akan muncul otomatis.
+          -->
+          <img src="ChatGPT Image May 8, 2026, 01_39_47 AM.png" alt="Web Developer"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="portfolio-img-placeholder"
+               style="display:none;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);">
+            <span style="color:rgba(255,255,255,0.3);font-size:3rem;">&#128187;</span>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-btn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-cat">Development</div>
+          <h3>Web Developer</h3>
+          <p>Proyek pengembangan website modern dengan interaksi dinamis dan tampilan yang responsif.</p>
+        </div>
+      </div>
+
+      <!-- Proyek 2 -->
+      <div class="portfolio-card reveal delay-2">
+        <div class="portfolio-img">
+          <img src="ChatGPT Image May 8, 2026, 01_44_07 AM.png" alt="Design Social Media"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="portfolio-img-placeholder"
+               style="display:none;background:linear-gradient(135deg,#1a0533,#3b0764,#6b21a8);">
+            <span style="color:rgba(255,255,255,0.3);font-size:3rem;">&#127774;</span>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-btn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-cat">Graphic Design</div>
+          <h3>Design Social Media</h3>
+          <p>Desain konten media sosial yang menarik, kreatif, dan komunikatif untuk berbagai platform.</p>
+        </div>
+      </div>
+
+      <!-- Proyek 3 -->
+      <div class="portfolio-card reveal delay-3">
+        <div class="portfolio-img">
+          <img src="ChatGPT Image May 8, 2026, 01_47_35 AM.png" alt="UI/UX"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="portfolio-img-placeholder"
+               style="display:none;background:linear-gradient(135deg,#0c1445,#1a237e,#283593);">
+            <span style="color:rgba(255,255,255,0.3);font-size:3rem;">&#128444;</span>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-btn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-cat">Experience Design</div>
+          <h3>Design Posters</h3>
+          <p>Desain poster yang menarik dan efektif untuk berbagai keperluan promosi dan komunikasi.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GUESTBOOK ═══════════════════════════════════ -->
+<section id="guestbook">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-title">Tinggalkan Pesan.</h2>
+      <p>Terima kasih sudah berkunjung! Tinggalkan nama dan pesan untuk saya.</p>
+    </div>
+
+    <!-- Form -->
+    <div class="gb-form reveal">
+      <div class="gb-field">
+        <label>Nama</label>
+        <input type="text" id="gb-name" placeholder="Nama kamu..." maxlength="100" />
+      </div>
+      <div class="gb-field">
+        <label>Pesan</label>
+        <textarea id="gb-message" placeholder="Tulis pesanmu di sini..." maxlength="1000" rows="3"></textarea>
+        <div class="gb-counter"><span id="gb-count">0</span>/1000</div>
+      </div>
+      <p id="gb-error">Nama dan pesan tidak boleh kosong.</p>
+      <button id="gb-submit" onclick="gbSubmit()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+        Kirim Pesan
+      </button>
+    </div>
+
+    <!-- Daftar Pesan -->
+    <div id="gb-list" class="gb-list"></div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div class="contact-glow-1"></div>
+      <div class="contact-glow-2"></div>
+      <div class="contact-inner">
+        <h2 class="contact-title">Mari Berkolaborasi.</h2>
+        <p class="contact-sub">
+          Tertarik untuk membangun sesuatu yang luar biasa bersama? Jangan ragu untuk menghubungi saya.
+        </p>
+        <div class="contact-info">
+          <div class="contact-chip">
+            <span class="chip-icon">&#9993;</span>
+            <!-- Ganti dengan email Anda -->
+            akbar.adilah@email.com
+          </div>
+          <div class="contact-chip">
+            <span class="chip-icon">&#128205;</span>
+            Universitas Samudra, Aceh
+          </div>
+          <div class="contact-chip">
+                <span class="call-icon">&#128222;</span>
+                +62 853 6098 7310
+              </div>
+        </div>
+        <button class="btn-primary" onclick="window.location.href='mailto:akbar.adilah@email.com'">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+          Kirim Pesan
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-logo">A<span>.</span>A</div>
+      <div class="footer-copy">
+        &copy; <span id="year"></span> Akbar Adilah. All rights reserved.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
